@@ -61,7 +61,7 @@
     "luxon": "^3.3.0",
     "node-fetch": "^2.6.9",
     "panini": "^1.7.2",
-    "papaparse": "^5.4.0",
+    "papaparse": "^5.7.1",
     "qrcode": "^1.5.1",
     "regenerator-runtime": "^0.13.11",
     "rimraf": "^3.0.2",
